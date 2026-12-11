@@ -20,7 +20,7 @@
 
 - Une séance ne projette qu'un seul film
 - chaque séance à un prix qui est fixe et qui ne peut pas être négatif
-- une séance à une date et une heure
+- une séance à une date et une heure qui lui est propre
 - on garde les séances passées et les futures (historique)
 
 ## SALLE
