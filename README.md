@@ -160,6 +160,6 @@ Les commits poussés après ne sont pas pris en compte.
 Un score automatique de 10 ne garantit pas une bonne note : un modèle
 incohérent avec des vues « arrangées » se voit à la lecture.
 
-## Nom, prénom, groupe
+## BARONI, Enzo, B29
 
 <!-- à compléter -->
